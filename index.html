@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premier - Simplifiez votre activité freelance grâce à l'IA</title>
+    <meta name="description"
+        content="Découvrez Premier, l'outil tout-en-un dopé à l'intelligence artificielle pour gérer vos clients, automatiser vos factures et piloter vos projets en toute simplicité.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Grid Background Decoration -->
+    <div class="grid-overlay"></div>
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+
+    <!-- Header / Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo" id="logo-link">
+                <svg class="logo-icon" width="32" height="32" viewBox="0 0 32 32" fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <rect width="32" height="32" rx="8" fill="url(#logo-grad)" />
+                    <path d="M10 22V10L16 16L22 10V22" stroke="white" stroke-width="3" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    <defs>
+                        <linearGradient id="logo-grad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#8B5CF6" />
+                            <stop offset="1" stop-color="#3B82F6" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span class="logo-text">Premier</span>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <a href="features.html" class="nav-link">Fonctionnalités</a>
+                <a href="pricing.html" class="nav-link">Tarifs</a>
+                <a href="about.html" class="nav-link">À propos</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="dashboard-demo.html" class="nav-link">Démo Live</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle-btn" aria-label="Changer le thème">
+                    <!-- Sun Icon -->
+                    <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <!-- Moon Icon -->
+                    <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+                <a href="dashboard-demo.html" class="btn btn-secondary nav-cta-secondary">Connexion</a>
+                <a href="contact.html" class="btn btn-primary nav-cta-primary" id="nav-cta">Essai Gratuit</a>
+                <button class="menu-hamburger" id="menu-hamburger-btn" aria-label="Ouvrir le menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="container hero-container">
+                <div class="hero-badge animate-fade-in">
+                    <span class="badge-tag">Nouveau</span>
+                    <span class="badge-text">L'Assistant IA v2.0 est disponible</span>
+                </div>
+
+                <h1 class="hero-title animate-slide-up">
+                    Propulsez votre activité freelance avec <span class="gradient-text">l'Intelligence
+                        Artificielle</span>
+                </h1>
+
+                <p class="hero-subtitle animate-slide-up">
+                    Premier regroupe vos clients, vos factures et vos projets au sein d'une interface d'exception.
+                    Laissez notre IA automatiser vos tâches administratives chronophages.
+                </p>
+
+                <div class="hero-actions animate-slide-up">
+                    <a href="contact.html" class="btn btn-primary btn-lg" id="hero-primary-cta">Commencer gratuitement</a>
+                    <a href="dashboard-demo.html" class="btn btn-outline btn-lg" id="hero-secondary-cta">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            style="margin-right: 8px; vertical-align: middle;">
+                            <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                        </svg>
+                        Voir la démo
+                    </a>
+                </div>
+
+                <div class="hero-visual animate-fade-in-up">
+                    <div class="visual-wrapper">
+                        <img src="assets/dashboard_preview.png" alt="Aperçu du Dashboard Premier" class="dashboard-img">
+                        <!-- Floating Badges for Visual Interest -->
+                        <div class="floating-card card-1">
+                            <div class="card-icon-wrapper purple">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                    <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="card-label">Factures payées</p>
+                                <p class="card-value">100%</p>
+                            </div>
+                        </div>
+                        <div class="floating-card card-2">
+                            <div class="card-icon-wrapper blue">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                                    <polyline points="2 17 12 22 22 17"></polyline>
+                                    <polyline points="2 12 12 17 22 12"></polyline>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="card-label">Productivité accrue</p>
+                                <p class="card-value">+35%</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Social Proof Section -->
+        <section class="social-proof">
+            <div class="container">
+                <p class="social-proof-title">Ils nous font confiance pour propulser leur croissance</p>
+                <div class="logo-cloud">
+                    <div class="logo-item">
+                        <span class="logo-placeholder">Stripe</span>
+                    </div>
+                    <div class="logo-item">
+                        <span class="logo-placeholder">Slack</span>
+                    </div>
+                    <div class="logo-item">
+                        <span class="logo-placeholder">Figma</span>
+                    </div>
+                    <div class="logo-item">
+                        <span class="logo-placeholder">Zapier</span>
+                    </div>
+                    <div class="logo-item">
+                        <span class="logo-placeholder">Notion</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features-section" id="features">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Tout ce dont vous avez besoin pour exceller</h2>
+                    <p class="section-subtitle">Oubliez les outils fragmentés. Nous rassemblons le meilleur de la
+                        gestion de projet et de la facturation dans une interface unifiée par l'IA.</p>
+                </div>
+
+                <div class="features-grid">
+                    <!-- Feature Card 1 -->
+                    <div class="feature-card">
+                        <div class="feature-icon purple">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="12" y1="1" x2="12" y2="23"></line>
+                                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                            </svg>
+                        </div>
+                        <h3>Facturation Intelligente</h3>
+                        <p>Créez des factures professionnelles en 3 secondes. Notre IA s'occupe des rappels automatiques
+                            et suit les paiements en temps réel.</p>
+                    </div>
+
+                    <!-- Feature Card 2 -->
+                    <div class="feature-card">
+                        <div class="feature-icon blue">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                <line x1="9" y1="3" x2="9" y2="21"></line>
+                                <line x1="15" y1="3" x2="15" y2="21"></line>
+                                <line x1="3" y1="9" x2="21" y2="9"></line>
+                            </svg>
+                        </div>
+                        <h3>Kanban Collaboratif</h3>
+                        <p>Visualisez l'avancée de vos missions. Assignez des tâches à vos collaborateurs ou partagez un
+                            tableau simplifié avec vos clients.</p>
+                    </div>
+
+                    <!-- Feature Card 3 -->
+                    <div class="feature-card">
+                        <div class="feature-icon pink">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                        </div>
+                        <h3>Suivi du Temps</h3>
+                        <p>Enregistrez vos heures de travail par projet d'un simple clic. Transformez instantanément
+                            votre feuille de temps en facture validée.</p>
+                    </div>
+
+                    <!-- Feature Card 4 -->
+                    <div class="feature-card">
+                        <div class="feature-icon orange">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z">
+                                </path>
+                                <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                                <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                            </svg>
+                        </div>
+                        <h3>Rapports Prédictifs IA</h3>
+                        <p>Analysez vos finances et anticipez vos flux de trésorerie grâce à nos prédictions d'IA basées
+                            sur votre historique d'activité.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Showcase / Interactive Demo Section -->
+        <section class="showcase-section" id="showcase">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Découvrez la puissance de l'intégration</h2>
+                    <p class="section-subtitle">Visualisez l'interface en action et découvrez comment Premier accélère
+                        votre flux de travail quotidien.</p>
+                </div>
+
+                <div class="showcase-container">
+                    <div class="showcase-tabs" id="showcase-tabs">
+                        <button class="showcase-tab active" data-target="tab-dashboard" id="tab-btn-dashboard">
+                            <span class="tab-number">01</span>
+                            <span class="tab-title">Tableau de Bord</span>
+                        </button>
+                        <button class="showcase-tab" data-target="tab-invoicing" id="tab-btn-invoicing">
+                            <span class="tab-number">02</span>
+                            <span class="tab-title">Factures en 1 Clic</span>
+                        </button>
+                        <button class="showcase-tab" data-target="tab-ai-helper" id="tab-btn-ai">
+                            <span class="tab-number">03</span>
+                            <span class="tab-title">Assistant IA</span>
+                        </button>
+                    </div>
+
+                    <div class="showcase-content-wrapper">
+                        <!-- Tab Content 1 -->
+                        <div class="showcase-content active" id="tab-dashboard">
+                            <div class="showcase-text">
+                                <h3>Une vue d'ensemble instantanée</h3>
+                                <p>Suivez vos indicateurs clés, votre chiffre d'affaires mensuel et le statut de vos
+                                    projets en cours en temps réel depuis une interface centralisée et intuitive.</p>
+                                <ul class="showcase-list">
+                                    <li>Mises à jour automatiques toutes les heures</li>
+                                    <li>Widgets personnalisables selon vos besoins</li>
+                                    <li>Indicateurs de santé financière en direct</li>
+                                </ul>
+                            </div>
+                            <div class="showcase-visual">
+                                <div class="showcase-mockup">
+                                    <div class="mockup-header">
+                                        <div class="mockup-dots"><span></span><span></span><span></span></div>
+                                        <div class="mockup-address">premier.io/dashboard</div>
+                                    </div>
+                                    <div class="mockup-body mockup-dashboard">
+                                        <div class="dashboard-header-mock">
+                                            <div class="line title-line"></div>
+                                            <div class="badge-mock">Juin 2026</div>
+                                        </div>
+                                        <div class="dashboard-grid-mock">
+                                            <div class="card-mock mini-card">
+                                                <div class="line sm"></div>
+                                                <div class="line lg"></div>
+                                            </div>
+                                            <div class="card-mock mini-card">
+                                                <div class="line sm"></div>
+                                                <div class="line lg"></div>
+                                            </div>
+                                            <div class="card-mock mini-card">
+                                                <div class="line sm"></div>
+                                                <div class="line lg"></div>
+                                            </div>
+                                        </div>
+                                        <div class="chart-mock">
+                                            <div class="bar" style="height: 40%"></div>
+                                            <div class="bar" style="height: 65%"></div>
+                                            <div class="bar" style="height: 50%"></div>
+                                            <div class="bar" style="height: 85%"></div>
+                                            <div class="bar" style="height: 70%"></div>
+                                            <div class="bar" style="height: 95%"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Tab Content 2 -->
+                        <div class="showcase-content" id="tab-invoicing">
+                            <div class="showcase-text">
+                                <h3>Générez des factures conformes</h3>
+                                <p>Plus besoin de passer des heures sur des tableurs. Entrez le client, le montant, et
+                                    laissez Premier générer un PDF professionnel optimisé.</p>
+                                <ul class="showcase-list">
+                                    <li>Conformité légale mise à jour automatiquement</li>
+                                    <li>Calcul de la TVA et des taxes automatisé</li>
+                                    <li>Bouton de paiement Stripe intégré directement</li>
+                                </ul>
+                            </div>
+                            <div class="showcase-visual">
+                                <div class="showcase-mockup">
+                                    <div class="mockup-header">
+                                        <div class="mockup-dots"><span></span><span></span><span></span></div>
+                                        <div class="mockup-address">premier.io/invoices/new</div>
+                                    </div>
+                                    <div class="mockup-body mockup-invoice">
+                                        <div class="invoice-form-mock">
+                                            <div class="input-mock-group">
+                                                <div class="line sm"></div>
+                                                <div class="input-mock">Client : Acme Corp</div>
+                                            </div>
+                                            <div class="input-mock-group">
+                                                <div class="line sm"></div>
+                                                <div class="input-mock">Montant : 2,500.00 €</div>
+                                            </div>
+                                            <div class="button-mock-group">
+                                                <div class="btn-mock-primary">Générer la Facture</div>
+                                            </div>
+                                        </div>
+                                        <div class="invoice-preview-mock">
+                                            <div class="invoice-header-preview">
+                                                <div class="circle-mock"></div>
+                                                <div class="line sm"></div>
+                                            </div>
+                                            <div class="invoice-lines-preview">
+                                                <div class="line xs"></div>
+                                                <div class="line xs"></div>
+                                                <div class="line xs"></div>
+                                            </div>
+                                            <div class="invoice-total-preview">
+                                                <div class="line sm"></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Tab Content 3 -->
+                        <div class="showcase-content" id="tab-ai-helper">
+                            <div class="showcase-text">
+                                <h3>Un assistant virtuel dédié</h3>
+                                <p>L'IA de Premier analyse les messages de vos clients et suggère des réponses adaptées,
+                                    prépare vos relances ou rédige vos propositions commerciales.</p>
+                                <ul class="showcase-list">
+                                    <li>Analyse de tonalité et correction d'erreurs</li>
+                                    <li>Traduction instantanée dans plus de 10 langues</li>
+                                    <li>Rédaction de rappels polis et professionnels</li>
+                                </ul>
+                            </div>
+                            <div class="showcase-visual">
+                                <div class="showcase-mockup">
+                                    <div class="mockup-header">
+                                        <div class="mockup-dots"><span></span><span></span><span></span></div>
+                                        <div class="mockup-address">premier.io/ai-assistant</div>
+                                    </div>
+                                    <div class="mockup-body mockup-ai">
+                                        <div class="chat-bubble user">
+                                            <p>Rédige un rappel poli pour la facture impayée d'Acme Corp.</p>
+                                        </div>
+                                        <div class="chat-bubble ai animate-pulse-border">
+                                            <div class="ai-avatar-mock">IA</div>
+                                            <div class="ai-text-mock">
+                                                <div class="line sm"></div>
+                                                <div class="line lg"></div>
+                                                <div class="line lg"></div>
+                                                <div class="line md"></div>
+                                            </div>
+                                        </div>
+                                        <div class="chat-input-mock">
+                                            <div class="line sm"></div>
+                                            <div class="send-btn-mock">
+                                                <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+                                                    <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"></path>
+                                                </svg>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials-section" id="testimonials">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Ce que disent nos utilisateurs</h2>
+                    <p class="section-subtitle">Découvrez comment des indépendants et créateurs de toute l'Europe ont
+                        transformé leur gestion quotidienne avec Premier.</p>
+                </div>
+
+                <div class="testimonials-grid">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">★★★★★</div>
+                        <p class="testimonial-text">"Premier a complètement changé ma routine de facturation. Je gagne
+                            au moins 4 heures par semaine grâce aux relances automatiques de l'IA. C'est magique !"</p>
+                        <div class="testimonial-user">
+                            <div class="avatar bg-purple">SR</div>
+                            <div>
+                                <h4 class="user-name">Sarah Roche</h4>
+                                <p class="user-role">Designer UI/UX Freelance</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">★★★★★</div>
+                        <p class="testimonial-text">"L'interface est d'une beauté et d'une fluidité incroyables. Mes
+                            clients adorent l'espace partagé où ils peuvent voir l'avancée du projet en temps réel."</p>
+                        <div class="testimonial-user">
+                            <div class="avatar bg-blue">ML</div>
+                            <div>
+                                <h4 class="user-name">Marc Lemaire</h4>
+                                <p class="user-role">Développeur Fullstack & Product Owner</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">★★★★★</div>
+                        <p class="testimonial-text">"En tant que petite agence, la centralisation des budgets et le
+                            suivi du temps nous permettent d'être enfin rentables sur chaque projet. L'IA prédictive est
+                            bluffante."</p>
+                        <div class="testimonial-user">
+                            <div class="avatar bg-pink">ED</div>
+                            <div>
+                                <h4 class="user-name">Elodie Duval</h4>
+                                <p class="user-role">Fondatrice de Studio Nova</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section class="pricing-section" id="pricing">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Des tarifs clairs, sans surprise</h2>
+                    <p class="section-subtitle">Commencez gratuitement et faites évoluer votre abonnement à mesure que
+                        votre activité grandit.</p>
+
+                    <div class="pricing-toggle-wrapper">
+                        <span class="toggle-label active" id="label-monthly">Mensuel</span>
+                        <button class="pricing-toggle" id="pricing-toggle-btn"
+                            aria-label="Basculer abonnement mensuel/annuel">
+                            <span class="toggle-dot"></span>
+                        </button>
+                        <span class="toggle-label" id="label-yearly">Annuel <span
+                                class="discount-badge">-20%</span></span>
+                    </div>
+                </div>
+
+                <div class="pricing-grid">
+                    <!-- Pricing Card 1 -->
+                    <div class="pricing-card" id="pricing-card-starter">
+                        <div class="card-badge-placeholder"></div>
+                        <h3 class="plan-name">Starter</h3>
+                        <p class="plan-description">Idéal pour démarrer votre activité sereinement.</p>
+                        <div class="plan-price">
+                            <span class="price-val" id="price-starter">19</span>
+                            <span class="price-currency">€</span>
+                            <span class="price-period">/mois</span>
+                        </div>
+                        <ul class="plan-features">
+                            <li>Jusqu'à 5 clients actifs</li>
+                            <li>Facturation et devis illimités</li>
+                            <li>Suivi du temps basique</li>
+                            <li>Support par email standard</li>
+                        </ul>
+                        <a href="#cta" class="btn btn-outline btn-full">Commencer Starter</a>
+                    </div>
+
+                    <!-- Pricing Card 2 (Featured) -->
+                    <div class="pricing-card featured" id="pricing-card-pro">
+                        <div class="card-badge">Recommandé</div>
+                        <h3 class="plan-name">Pro</h3>
+                        <p class="plan-description">Parfait pour les freelances en pleine croissance.</p>
+                        <div class="plan-price">
+                            <span class="price-val" id="price-pro">49</span>
+                            <span class="price-currency">€</span>
+                            <span class="price-period">/mois</span>
+                        </div>
+                        <ul class="plan-features">
+                            <li>Clients et projets illimités</li>
+                            <li>Relances automatiques par IA</li>
+                            <li>Tableaux Kanban collaboratifs</li>
+                            <li>Statistiques financières avancées</li>
+                            <li>Support prioritaire 7j/7</li>
+                        </ul>
+                        <a href="#cta" class="btn btn-primary btn-full">Choisir Pro</a>
+                    </div>
+
+                    <!-- Pricing Card 3 -->
+                    <div class="pricing-card" id="pricing-card-agency">
+                        <div class="card-badge-placeholder"></div>
+                        <h3 class="plan-name">Agence</h3>
+                        <p class="plan-description">Conçu pour les équipes et agences ambitieuses.</p>
+                        <div class="plan-price">
+                            <span class="price-val" id="price-agency">99</span>
+                            <span class="price-currency">€</span>
+                            <span class="price-period">/mois</span>
+                        </div>
+                        <ul class="plan-features">
+                            <li>Jusqu'à 10 collaborateurs inclus</li>
+                            <li>Espace client en marque blanche</li>
+                            <li>API et intégrations personnalisées</li>
+                            <li>Analyses prédictives par IA</li>
+                            <li>Account Manager dédié</li>
+                        </ul>
+                        <a href="#cta" class="btn btn-outline btn-full">Découvrir Agence</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section" id="faq">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Questions fréquentes</h2>
+                    <p class="section-subtitle">Tout ce que vous devez savoir pour démarrer sereinement avec Premier.
+                    </p>
+                </div>
+
+                <div class="faq-accordion" id="faq-accordion">
+                    <!-- FAQ Item 1 -->
+                    <div class="faq-item" id="faq-item-1">
+                        <button class="faq-trigger" aria-expanded="false" aria-controls="faq-content-1">
+                            <span>Comment fonctionne l'essai gratuit de 14 jours ?</span>
+                            <svg class="chevron-icon" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="faq-content" id="faq-content-1" hidden>
+                            <div class="faq-inner">
+                                <p>L'essai gratuit vous donne un accès illimité à toutes les fonctionnalités de la
+                                    formule Pro pendant 14 jours. Aucune carte de crédit n'est requise pour s'inscrire.
+                                    À la fin de l'essai, vous pouvez choisir de vous abonner ou de conserver un compte
+                                    Starter gratuit limité.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 2 -->
+                    <div class="faq-item" id="faq-item-2">
+                        <button class="faq-trigger" aria-expanded="false" aria-controls="faq-content-2">
+                            <span>L'assistant IA est-il inclus dans tous les forfaits ?</span>
+                            <svg class="chevron-icon" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="faq-content" id="faq-content-2" hidden>
+                            <div class="faq-inner">
+                                <p>L'assistant IA de base est inclus dans toutes nos formules payantes (Pro et Agence).
+                                    La formule Pro dispose d'un quota mensuel de requêtes IA largement suffisant pour un
+                                    freelance. La formule Agence inclut des fonctionnalités d'IA avancées et des crédits
+                                    de traitement supplémentaires.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 3 -->
+                    <div class="faq-item" id="faq-item-3">
+                        <button class="faq-trigger" aria-expanded="false" aria-controls="faq-content-3">
+                            <span>Puis-je exporter mes données vers d'autres outils ?</span>
+                            <svg class="chevron-icon" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="faq-content" id="faq-content-3" hidden>
+                            <div class="faq-inner">
+                                <p>Absolument. Vos données vous appartiennent. Vous pouvez exporter toutes vos factures,
+                                    vos clients, vos feuilles de temps et vos tâches au format CSV, PDF ou JSON à tout
+                                    moment. Nous proposons également des synchronisations automatiques avec QuickBooks
+                                    et Slack.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 4 -->
+                    <div class="faq-item" id="faq-item-4">
+                        <button class="faq-trigger" aria-expanded="false" aria-controls="faq-content-4">
+                            <span>Y a-t-il un engagement sur les abonnements ?</span>
+                            <svg class="chevron-icon" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="faq-content" id="faq-content-4" hidden>
+                            <div class="faq-inner">
+                                <p>Non, nos abonnements sont sans engagement si vous choisissez la facturation
+                                    mensuelle. Vous pouvez annuler, mettre à jour ou rétrograder votre abonnement à tout
+                                    moment d'un simple clic depuis vos paramètres. La facturation annuelle vous engage
+                                    pour 12 mois mais vous permet d'économiser 20%.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA Section -->
+        <section class="final-cta-section" id="cta">
+            <div class="container">
+                <div class="cta-banner">
+                    <div class="cta-glow"></div>
+                    <h2 class="cta-title">Libérez-vous des tâches répétitives dès aujourd'hui</h2>
+                    <p class="cta-subtitle">Rejoignez plus de 5 000 indépendants et agences qui ont choisi d'accélérer
+                        leur business avec Premier.</p>
+
+                    <form class="cta-form" id="newsletter-form" action="#" method="POST">
+                        <input type="email" class="cta-input" id="cta-email-input"
+                            placeholder="Entrez votre adresse e-mail" required aria-label="Votre adresse e-mail">
+                        <button type="submit" class="btn btn-primary" id="cta-submit-btn">Commencer l'essai
+                            gratuit</button>
+                    </form>
+                    <p class="cta-disclaimer">Essai gratuit de 14 jours • Aucune carte de crédit requise</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="index.html" class="logo footer-logo">
+                    <svg class="logo-icon" width="24" height="24" viewBox="0 0 32 32" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <rect width="32" height="32" rx="8" fill="url(#logo-grad-footer)" />
+                        <path d="M10 22V10L16 16L22 10V22" stroke="white" stroke-width="3" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <defs>
+                            <linearGradient id="logo-grad-footer" x1="0" y1="0" x2="32" y2="32"
+                                gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#8B5CF6" />
+                                <stop offset="1" stop-color="#3B82F6" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                    <span class="logo-text">Premier</span>
+                </a>
+                <p class="footer-desc">L'outil de gestion ultime propulsé par l'IA pour automatiser le quotidien des
+                    professionnels indépendants.</p>
+            </div>
+
+            <div class="footer-links-group">
+                <div class="footer-column">
+                    <h4>Produit</h4>
+                    <a href="features.html">Fonctionnalités</a>
+                    <a href="dashboard-demo.html">Démo interactive</a>
+                    <a href="pricing.html">Tarifs</a>
+                    <a href="pricing.html#faq">Questions fréquentes</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Entreprise</h4>
+                    <a href="about.html">À propos</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="#">Carrières</a>
+                    <a href="#">Blog</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Ressources</h4>
+                    <a href="#">Documentation</a>
+                    <a href="#">Aide & Support</a>
+                    <a href="#">Sécurité</a>
+                    <a href="#">Statut API</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Légal</h4>
+                    <a href="#">Confidentialité</a>
+                    <a href="#">Conditions d'utilisation</a>
+                    <a href="#">Mentions légales</a>
+                    <a href="#">Cookies</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p class="copyright">&copy; 2026 Premier Inc. Tous droits réservés. Conçu avec passion.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Twitter">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z">
+                            </path>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="GitHub">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                            </path>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="LinkedIn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                            </path>
+                            <rect x="2" y="9" width="4" height="12"></rect>
+                            <circle cx="4" cy="4" r="2"></circle>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="app.js"></script>
+</body>
+
+</html>

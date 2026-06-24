@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Démo Live - Premier</title>
+    <meta name="description"
+        content="Essayez le dashboard de Premier en direct. Testez le Kanban, la facturation en un clic et l'assistant IA directement dans votre navigateur.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Grid Background Decoration -->
+    <div class="grid-overlay"></div>
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+
+    <!-- Header / Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo" id="logo-link">
+                <svg class="logo-icon" width="32" height="32" viewBox="0 0 32 32" fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <rect width="32" height="32" rx="8" fill="url(#logo-grad)" />
+                    <path d="M10 22V10L16 16L22 10V22" stroke="white" stroke-width="3" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    <defs>
+                        <linearGradient id="logo-grad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#8B5CF6" />
+                            <stop offset="1" stop-color="#3B82F6" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span class="logo-text">Premier</span>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <a href="features.html" class="nav-link">Fonctionnalités</a>
+                <a href="pricing.html" class="nav-link">Tarifs</a>
+                <a href="about.html" class="nav-link">À propos</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="dashboard-demo.html" class="nav-link active">Démo Live</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle-btn" aria-label="Changer le thème">
+                    <!-- Sun Icon -->
+                    <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <!-- Moon Icon -->
+                    <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+                <a href="dashboard-demo.html" class="btn btn-secondary nav-cta-secondary">Connexion</a>
+                <a href="contact.html" class="btn btn-primary nav-cta-primary" id="nav-cta">Essai Gratuit</a>
+                <button class="menu-hamburger" id="menu-hamburger-btn" aria-label="Ouvrir le menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Interactive Dashboard Demo Section -->
+        <section class="dashboard-demo-section">
+            <div class="container">
+                <div class="demo-title-container">
+                    <div class="hero-badge">
+                        <span class="badge-tag">Prototype Interactif</span>
+                        <span class="badge-text">Aucune inscription requise</span>
+                    </div>
+                    <h1 class="page-title">Découvrez l'interface de <span class="gradient-text">Premier</span></h1>
+                    <p class="page-subtitle" style="margin: 0 auto;">Prenez en main la solution. Testez les différents onglets de l'application ci-dessous en direct.</p>
+                </div>
+
+                <!-- macOS style app mockup window -->
+                <div class="app-window">
+                    <!-- Header with circles and active title -->
+                    <div class="app-header-bar">
+                        <div class="window-controls">
+                            <span class="control-dot close"></span>
+                            <span class="control-dot minimize"></span>
+                            <span class="control-dot maximize"></span>
+                        </div>
+                        <div class="window-title" id="active-screen-title">Tableau de Bord — Premier App</div>
+                        <div class="window-user-profile">
+                            <span style="font-size: 11px; font-weight: 600;">Jean Martin</span>
+                            <div class="profile-avatar">JM</div>
+                        </div>
+                    </div>
+
+                    <!-- Main App Layout Body -->
+                    <div class="app-body">
+                        <!-- Left Sidebar Navigation -->
+                        <aside class="app-sidebar">
+                            <div class="sidebar-menu-item active" data-screen="screen-dashboard" id="menu-item-dashboard">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="3" y="3" width="7" height="9"></rect>
+                                    <rect x="14" y="3" width="7" height="5"></rect>
+                                    <rect x="14" y="12" width="7" height="9"></rect>
+                                    <rect x="3" y="16" width="7" height="5"></rect>
+                                </svg>
+                                <span>Dashboard</span>
+                            </div>
+                            <div class="sidebar-menu-item" data-screen="screen-kanban" id="menu-item-kanban">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                    <line x1="9" y1="3" x2="9" y2="21"></line>
+                                    <line x1="15" y1="3" x2="15" y2="21"></line>
+                                </svg>
+                                <span>Projets (Kanban)</span>
+                            </div>
+                            <div class="sidebar-menu-item" data-screen="screen-billing" id="menu-item-billing">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="12" y1="1" x2="12" y2="23"></line>
+                                    <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                                </svg>
+                                <span>Factures</span>
+                            </div>
+                            <div class="sidebar-menu-item" data-screen="screen-ai" id="menu-item-ai">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                                </svg>
+                                <span>Assistant IA</span>
+                            </div>
+                        </aside>
+
+                        <!-- Main Screen Content Area -->
+                        <main class="app-main-content">
+
+                            <!-- Screen 1: Dashboard Home -->
+                            <div class="demo-screen active" id="screen-dashboard">
+                                <div class="screen-header">
+                                    <h2 class="screen-title">Bienvenue sur votre espace, Jean</h2>
+                                    <p class="screen-desc">Voici la situation globale de votre activité aujourd'hui.</p>
+                                </div>
+
+                                <div class="dashboard-grid">
+                                    <div class="dashboard-stats-card">
+                                        <span class="card-head">Chiffre d'Affaires Mensuel</span>
+                                        <span class="card-value">14 250,00 €</span>
+                                        <span class="card-change">↑ +12.4% ce mois</span>
+                                    </div>
+                                    <div class="dashboard-stats-card">
+                                        <span class="card-head">Factures en Attente</span>
+                                        <span class="card-value">2 factures</span>
+                                        <span class="card-change" style="color: var(--text-secondary);">Relances IA planifiées</span>
+                                    </div>
+                                    <div class="dashboard-stats-card">
+                                        <span class="card-head">Heures Travaillées (Juin)</span>
+                                        <span class="card-value">34,5 heures</span>
+                                        <span class="card-change">↑ +8h cette semaine</span>
+                                    </div>
+                                </div>
+
+                                <div class="chart-card">
+                                    <span class="card-head">Activité Financière Recente (Revenus encaissés)</span>
+                                    <div class="chart-bar-container">
+                                        <div class="chart-bar" style="height: 40%;" data-value="2 400 €"></div>
+                                        <div class="chart-bar" style="height: 60%;" data-value="3 600 €"></div>
+                                        <div class="chart-bar" style="height: 50%;" data-value="3 000 €"></div>
+                                        <div class="chart-bar" style="height: 80%;" data-value="4 800 €"></div>
+                                        <div class="chart-bar" style="height: 70%;" data-value="4 200 €"></div>
+                                        <div class="chart-bar" style="height: 95%;" data-value="5 700 €"></div>
+                                    </div>
+                                    <div class="chart-labels">
+                                        <span class="chart-label">Jan</span>
+                                        <span class="chart-label">Fév</span>
+                                        <span class="chart-label">Mar</span>
+                                        <span class="chart-label">Avr</span>
+                                        <span class="chart-label">Mai</span>
+                                        <span class="chart-label">Juin</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Screen 2: Kanban Project -->
+                            <div class="demo-screen" id="screen-kanban">
+                                <div class="screen-header">
+                                    <h2 class="screen-title">Gestion de Projet</h2>
+                                    <p class="screen-desc">Glissez-déposez les cartes ou utilisez le bouton pour mettre à jour l'avancement des tâches.</p>
+                                </div>
+
+                                <div class="kanban-columns-container">
+                                    <!-- Column 1 -->
+                                    <div class="kanban-col" id="col-todo">
+                                        <div class="kanban-col-header">
+                                            <span class="kanban-col-title">À faire</span>
+                                            <span class="kanban-badge" id="badge-todo">1</span>
+                                        </div>
+                                        <div class="kanban-cards-wrapper" id="wrapper-todo">
+                                            <div class="kanban-task-card" draggable="true" id="task-1">
+                                                <span class="task-tag purple">Design</span>
+                                                <h4 class="task-title">Maquettes UI/UX Dashboard</h4>
+                                                <div class="task-footer">
+                                                    <span>Échéance: 25 Juin</span>
+                                                    <button class="task-move-btn" onclick="moveTask('task-1')">Déplacer</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- Column 2 -->
+                                    <div class="kanban-col" id="col-progress">
+                                        <div class="kanban-col-header">
+                                            <span class="kanban-col-title">En cours</span>
+                                            <span class="kanban-badge" id="badge-progress">1</span>
+                                        </div>
+                                        <div class="kanban-cards-wrapper" id="wrapper-progress">
+                                            <div class="kanban-task-card" draggable="true" id="task-2">
+                                                <span class="task-tag blue">Dev</span>
+                                                <h4 class="task-title">Intégration API de paiement</h4>
+                                                <div class="task-footer">
+                                                    <span>Échéance: 29 Juin</span>
+                                                    <button class="task-move-btn" onclick="moveTask('task-2')">Déplacer</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- Column 3 -->
+                                    <div class="kanban-col" id="col-done">
+                                        <div class="kanban-col-header">
+                                            <span class="kanban-col-title">Terminé</span>
+                                            <span class="kanban-badge" id="badge-done">1</span>
+                                        </div>
+                                        <div class="kanban-cards-wrapper" id="wrapper-done">
+                                            <div class="kanban-task-card" draggable="true" id="task-3">
+                                                <span class="task-tag pink">Marketing</span>
+                                                <h4 class="task-title">Campagne Newsletter lancement</h4>
+                                                <div class="task-footer">
+                                                    <span>Complété</span>
+                                                    <button class="task-move-btn" onclick="moveTask('task-3')">Déplacer</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Screen 3: Facturation Generator -->
+                            <div class="demo-screen" id="screen-billing">
+                                <div class="screen-header">
+                                    <h2 class="screen-title">Générateur de Factures</h2>
+                                    <p class="screen-desc">Saisissez les détails à gauche, la facture se met à jour en temps réel à droite.</p>
+                                </div>
+
+                                <div class="billing-layout">
+                                    <!-- Form -->
+                                    <div class="billing-form">
+                                        <div class="form-group">
+                                            <label class="form-label">Nom du client</label>
+                                            <input type="text" class="form-input" id="invoice-client" value="Acme Corp" placeholder="Client">
+                                        </div>
+                                        <div class="form-row">
+                                            <div class="form-group">
+                                                <label class="form-label">Montant (€)</label>
+                                                <input type="number" class="form-input" id="invoice-amount" value="3500" placeholder="0.00">
+                                            </div>
+                                            <div class="form-group">
+                                                <label class="form-label">Numéro de Facture</label>
+                                                <input type="text" class="form-input" id="invoice-number" value="FA-2026-004">
+                                            </div>
+                                        </div>
+                                        <div class="form-group">
+                                            <label class="form-label">Description du Service</label>
+                                            <textarea class="form-input" id="invoice-desc" style="min-height: 80px;" placeholder="Prestation effectuée...">Développement Frontend et design du site vitrine</textarea>
+                                        </div>
+                                        <button class="btn btn-primary" id="btn-create-invoice-demo" style="margin-top: 10px;">Générer la facture</button>
+                                    </div>
+
+                                    <!-- Preview paper sheet -->
+                                    <div class="billing-preview" id="billing-sheet-preview">
+                                        <div class="billing-preview-header">
+                                            <div class="preview-logo">
+                                                <svg width="24" height="24" viewBox="0 0 32 32" fill="none">
+                                                    <rect width="32" height="32" rx="6" fill="#8B5CF6"/>
+                                                    <path d="M10 22V10L16 16L22 10V22" stroke="white" stroke-width="3" stroke-linecap="round"/>
+                                                </svg>
+                                                <span>Premier</span>
+                                            </div>
+                                            <div class="preview-meta">
+                                                <p>Facture : <strong id="preview-no">FA-2026-004</strong></p>
+                                                <p>Date : 21/06/2026</p>
+                                            </div>
+                                        </div>
+
+                                        <div class="preview-addresses">
+                                            <div>
+                                                <p style="font-weight: bold; color: #0f172a;">Émetteur :</p>
+                                                <p>Jean Martin</p>
+                                                <p>jean@martin.io</p>
+                                            </div>
+                                            <div style="text-align: right;">
+                                                <p style="font-weight: bold; color: #0f172a;">Facturé à :</p>
+                                                <p id="preview-client">Acme Corp</p>
+                                                <p>contact@acme.com</p>
+                                            </div>
+                                        </div>
+
+                                        <table class="preview-table">
+                                            <thead>
+                                                <tr>
+                                                    <th style="text-align: left;">Description de la mission</th>
+                                                    <th style="text-align: right;">Total HT</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr>
+                                                    <td id="preview-desc" style="color: #475569;">Développement Frontend et design du site vitrine</td>
+                                                    <td id="preview-cost" style="text-align: right; font-weight: 600; color: #0f172a;">3 500,00 €</td>
+                                                </tr>
+                                                <tr class="total-row">
+                                                    <td>Montant Total TTC (TVA non applicable)</td>
+                                                    <td id="preview-total" style="text-align: right; color: #8B5CF6;">3 500,00 €</td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+
+                                        <div class="billing-preview-footer">
+                                            <p>Merci pour votre confiance. Règlement sous 30 jours par virement bancaire.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Screen 4: AI Assistant chat -->
+                            <div class="demo-screen" id="screen-ai">
+                                <div class="screen-header">
+                                    <h2 class="screen-title">Assistant IA de Premier</h2>
+                                    <p class="screen-desc">Sélectionnez une commande d'action ou discutez pour automatiser vos tâches quotidiennes.</p>
+                                </div>
+
+                                <div class="ai-layout">
+                                    <!-- Messages Area -->
+                                    <div class="ai-messages" id="ai-chat-messages">
+                                        <div class="ai-bubble assistant">
+                                            Bonjour Jean ! Je suis votre assistant IA dédié. Choisissez l'une des requêtes ci-dessous ou posez-moi une question pour commencer.
+                                        </div>
+                                    </div>
+
+                                    <!-- Bottom input area -->
+                                    <div class="ai-input-area">
+                                        <div class="ai-suggestions">
+                                            <button class="ai-suggest-btn" onclick="triggerAISuggestion('Relancer un client')">Relancer un client</button>
+                                            <button class="ai-suggest-btn" onclick="triggerAISuggestion('Rédiger une proposition commerciale')">Rédiger un contrat</button>
+                                            <button class="ai-suggest-btn" onclick="triggerAISuggestion('Analyser ma trésorerie')">Analyser ma trésorerie</button>
+                                        </div>
+                                        <div class="ai-input-wrapper">
+                                            <input type="text" class="ai-input" id="ai-text-input" placeholder="Demander quelque chose à l'IA...">
+                                            <button class="ai-send-btn" id="ai-btn-send">
+                                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                                                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                                                </svg>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </main>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="index.html" class="logo footer-logo">
+                    <svg class="logo-icon" width="24" height="24" viewBox="0 0 32 32" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <rect width="32" height="32" rx="8" fill="url(#logo-grad-footer)" />
+                        <path d="M10 22V10L16 16L22 10V22" stroke="white" stroke-width="3" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <defs>
+                            <linearGradient id="logo-grad-footer" x1="0" y1="0" x2="32" y2="32"
+                                gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#8B5CF6" />
+                                <stop offset="1" stop-color="#3B82F6" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                    <span class="logo-text">Premier</span>
+                </a>
+                <p class="footer-desc">L'outil de gestion ultime propulsé par l'IA pour automatiser le quotidien des
+                    professionnels indépendants.</p>
+            </div>
+
+            <div class="footer-links-group">
+                <div class="footer-column">
+                    <h4>Produit</h4>
+                    <a href="features.html">Fonctionnalités</a>
+                    <a href="dashboard-demo.html">Démo interactive</a>
+                    <a href="pricing.html">Tarifs</a>
+                    <a href="pricing.html#faq">Questions fréquentes</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Entreprise</h4>
+                    <a href="about.html">À propos</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="#">Carrières</a>
+                    <a href="#">Blog</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Ressources</h4>
+                    <a href="#">Documentation</a>
+                    <a href="#">Aide & Support</a>
+                    <a href="#">Sécurité</a>
+                    <a href="#">Statut API</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Légal</h4>
+                    <a href="#">Confidentialité</a>
+                    <a href="#">Conditions d'utilisation</a>
+                    <a href="#">Mentions légales</a>
+                    <a href="#">Cookies</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p class="copyright">&copy; 2026 Premier Inc. Tous droits réservés. Conçu avec passion.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Twitter">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z">
+                            </path>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="GitHub">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                            </path>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="LinkedIn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                </path>
+                            <rect x="2" y="9" width="4" height="12"></rect>
+                            <circle cx="4" cy="4" r="2"></circle>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="app.js"></script>
+</body>
+
+</html>

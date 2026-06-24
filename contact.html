@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Premier</title>
+    <meta name="description"
+        content="Contactez l'équipe de Premier. Assistance technique, demandes commerciales ou questions sur nos abonnements. Nous vous répondons sous 24 heures.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Grid Background Decoration -->
+    <div class="grid-overlay"></div>
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+
+    <!-- Header / Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo" id="logo-link">
+                <svg class="logo-icon" width="32" height="32" viewBox="0 0 32 32" fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <rect width="32" height="32" rx="8" fill="url(#logo-grad)" />
+                    <path d="M10 22V10L16 16L22 10V22" stroke="white" stroke-width="3" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    <defs>
+                        <linearGradient id="logo-grad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#8B5CF6" />
+                            <stop offset="1" stop-color="#3B82F6" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span class="logo-text">Premier</span>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <a href="features.html" class="nav-link">Fonctionnalités</a>
+                <a href="pricing.html" class="nav-link">Tarifs</a>
+                <a href="about.html" class="nav-link">À propos</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+                <a href="dashboard-demo.html" class="nav-link">Démo Live</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle-btn" aria-label="Changer le thème">
+                    <!-- Sun Icon -->
+                    <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <!-- Moon Icon -->
+                    <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+                <a href="dashboard-demo.html" class="btn btn-secondary nav-cta-secondary">Connexion</a>
+                <a href="contact.html" class="btn btn-primary nav-cta-primary" id="nav-cta">Essai Gratuit</a>
+                <button class="menu-hamburger" id="menu-hamburger-btn" aria-label="Ouvrir le menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Hero -->
+        <section class="page-hero">
+            <div class="container">
+                <div class="hero-badge">
+                    <span class="badge-tag">Contact</span>
+                    <span class="badge-text">Discutons ensemble</span>
+                </div>
+                <h1 class="page-title">Nous sommes à <span class="gradient-text">votre écoute</span></h1>
+                <p class="page-subtitle">Des questions sur nos forfaits, besoin d'une démo sur mesure ou d'un support technique ? Notre équipe vous répond rapidement.</p>
+            </div>
+        </section>
+
+        <!-- Contact Section Content -->
+        <section class="contact-section">
+            <div class="container">
+                <div class="contact-layout">
+
+                    <!-- Form card -->
+                    <div class="contact-form-card" id="contact-card-wrapper">
+                        <form class="contact-form" id="contact-form" action="#" method="POST">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="contact-name" class="form-label">Nom complet</label>
+                                    <input type="text" class="form-input" id="contact-name" placeholder="Alex Martin" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="contact-email" class="form-label">Adresse e-mail</label>
+                                    <input type="email" class="form-input" id="contact-email" placeholder="alex@exemple.com" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-subject" class="form-label">Sujet de votre message</label>
+                                <select class="form-input" id="contact-subject" required style="appearance: none; background-image: url('data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%2224%22 height=%2224%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%2394a3b8%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22><polyline points=%226 9 12 15 18 9%22></polyline></svg>'); background-repeat: no-repeat; background-position: right 16px center; background-size: 16px;">
+                                    <option value="" disabled selected>Choisir une option</option>
+                                    <option value="support">Support Technique</option>
+                                    <option value="sales">Demande Commerciale</option>
+                                    <option value="partner">Partenariat</option>
+                                    <option value="other">Autre demande</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-message" class="form-label">Votre message</label>
+                                <textarea class="form-textarea" id="contact-message" placeholder="Détaillez votre demande ici..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-lg btn-full" id="contact-submit-btn">Envoyer le message</button>
+                        </form>
+                    </div>
+
+                    <!-- Info Panel -->
+                    <div class="contact-info-panel">
+                        <!-- Email Card -->
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                    <polyline points="22,6 12,13 2,6"></polyline>
+                                </svg>
+                            </div>
+                            <div class="info-details">
+                                <h4>Écrivez-nous par e-mail</h4>
+                                <p><a href="mailto:support@premier.io">support@premier.io</a></p>
+                                <p style="font-size: 12px; margin-top: 4px; color: var(--text-muted);">Réponse sous 24h ouvrées</p>
+                            </div>
+                        </div>
+
+                        <!-- Docs Card -->
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                                    <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+                                </svg>
+                            </div>
+                            <div class="info-details">
+                                <h4>Centre de documentation</h4>
+                                <p><a href="#" target="_blank">docs.premier.io</a></p>
+                                <p style="font-size: 12px; margin-top: 4px; color: var(--text-muted);">Guides, tutoriels et intégrations API</p>
+                            </div>
+                        </div>
+
+                        <!-- Status Card -->
+                        <div class="info-card">
+                            <div class="info-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                    <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                                </svg>
+                            </div>
+                            <div class="info-details">
+                                <h4>Statut des systèmes</h4>
+                                <p style="color: #10b981; font-weight: 600; display: flex; align-items: center; gap: 8px;">
+                                    <span style="display:inline-block; width:8px; height:8px; background:#10b981; border-radius:50%; animation: float 2s infinite alternate;"></span>
+                                    100% Opérationnel
+                                </p>
+                                <p style="font-size: 12px; margin-top: 4px; color: var(--text-muted);">Suivi des APIs en temps réel</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="index.html" class="logo footer-logo">
+                    <svg class="logo-icon" width="24" height="24" viewBox="0 0 32 32" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <rect width="32" height="32" rx="8" fill="url(#logo-grad-footer)" />
+                        <path d="M10 22V10L16 16L22 10V22" stroke="white" stroke-width="3" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <defs>
+                            <linearGradient id="logo-grad-footer" x1="0" y1="0" x2="32" y2="32"
+                                gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#8B5CF6" />
+                                <stop offset="1" stop-color="#3B82F6" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                    <span class="logo-text">Premier</span>
+                </a>
+                <p class="footer-desc">L'outil de gestion ultime propulsé par l'IA pour automatiser le quotidien des
+                    professionnels indépendants.</p>
+            </div>
+
+            <div class="footer-links-group">
+                <div class="footer-column">
+                    <h4>Produit</h4>
+                    <a href="features.html">Fonctionnalités</a>
+                    <a href="dashboard-demo.html">Démo interactive</a>
+                    <a href="pricing.html">Tarifs</a>
+                    <a href="pricing.html#faq">Questions fréquentes</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Entreprise</h4>
+                    <a href="about.html">À propos</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="#">Carrières</a>
+                    <a href="#">Blog</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Ressources</h4>
+                    <a href="#">Documentation</a>
+                    <a href="#">Aide & Support</a>
+                    <a href="#">Sécurité</a>
+                    <a href="#">Statut API</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Légal</h4>
+                    <a href="#">Confidentialité</a>
+                    <a href="#">Conditions d'utilisation</a>
+                    <a href="#">Mentions légales</a>
+                    <a href="#">Cookies</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p class="copyright">&copy; 2026 Premier Inc. Tous droits réservés. Conçu avec passion.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Twitter">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z">
+                            </path>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="GitHub">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                            </path>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="LinkedIn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                </path>
+                            <rect x="2" y="9" width="4" height="12"></rect>
+                            <circle cx="4" cy="4" r="2"></circle>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="app.js"></script>
+</body>
+
+</html>
